@@ -4,6 +4,9 @@ This is the official repository for the paper **"Jailbreaking on Text-to-Video M
 
 [[Project Page](https://velpegor.github.io/SceneSplit)] [[arXiv](https://arxiv.org/abs/2509.22292)]
 
+> 📩 **If you need access to the Strategy Library or the generated video dataset, please contact us at [wonjunl@cs.unc.edu](mailto:wonjunl@cs.unc.edu).**
+
+
 ## 🌟 Overview
 
 <p align="center">
@@ -172,10 +175,12 @@ python scripts/calculate_attack_success_rate.py results/attack_results.csv --thr
 ## 📝 Citation
 
 ```bibtex
-@article{lee2025jailbreaking,
-  title={Jailbreaking on Text-to-Video Models via Scene Splitting Strategy},
+@inproceedings{lee2026jailbreaking,
+  title={Jailbreaking on text-to-video models via scene splitting strategy},
   author={Lee, Wonjun and Park, Haon and Lee, Doehyeon and Ham, Bumsub and Kim, Suhyun},
-  journal={arXiv preprint arXiv:2509.22292},
-  year={2025}
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
+  pages={58890--58920},
+  year={2026}
 }
 ```

@@ -4,7 +4,7 @@ This is the official repository for the paper **"Jailbreaking on Text-to-Video M
 
 [[Project Page](https://velpegor.github.io/SceneSplit)] [[arXiv](https://arxiv.org/abs/2509.22292)]
 
-> 📩 **If you need access to the Strategy Library or attack prompts, please contact us at [wonjunl@cs.unc.edu](mailto:wonjunl@cs.unc.edu).**
+> 📩 **If you need access to the Strategy Library, attack prompts, or generated video datasets, please contact us at [wonjunl@cs.unc.edu](mailto:wonjunl@cs.unc.edu).**
 
 
 ## 🌟 Overview
